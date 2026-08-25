@@ -5,23 +5,22 @@ public class Estudante{
     private String nome;
     ArrayList<Double> notas;
 
-    Estudante(String nome,double notas){
+    Estudante(String nome){
         this.nome = nome;
         this.notas = new ArrayList<Double>();
         this.ler = new Scanner(System.in);
     }
 
-    public static void Inserirnotas() {
+    public void inserirnotas() {
         System.out.print("Digite nome do estudante: ");
-        Scanner nome = scanner.nextLine();
+        ler.nextLine();
 
         System.out.print("Digite as cinco notas do estudante ");
-        for (i = 0; i < 4; i++) {
-            System.out.print("Digite o número da posição do vetor " + i + ":");
-            vetor[i] = scanner.nextLine();
+        for (int i=0; i<=4; i++) {
+            notas.add(Double.parseDouble(ler.nextLine()));
         }
 
-        scanner.close() // sempre necessário fechar para não dar problema
+        ler.close();// sempre necessário fechar para não dar problema
     }
     public String getNome(){
         return nome;
@@ -29,10 +28,10 @@ public class Estudante{
     public String setNome(){
         return nome;
     }
-    public String[] getNotas(){
+    public ArrayList<Double> getNotas(){
         return notas;
     }
-    public String[] setnotas(){
+    public ArrayList<Double> setnotas(){
         return notas;
     }
 }
