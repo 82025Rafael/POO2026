@@ -1,13 +1,16 @@
+import java.util.ArrayList;
 import java.util.Scanner;
-Public Class Estudante{
-    Scanner ler = new Scanner(System.li);
+public class Estudante{
+    private Scanner ler;
     private String nome;
-    private double[4] notas;
+    ArrayList<Double> notas;
 
     Estudante(String nome,double notas){
-        this.nome = nome
-        this.notas = new double[4];
+        this.nome = nome;
+        this.notas = new ArrayList<Double>();
+        this.ler = new Scanner(System.in);
     }
+
     public static void Inserirnotas() {
         System.out.print("Digite nome do estudante: ");
         Scanner nome = scanner.nextLine();
